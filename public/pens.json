@@ -1,0 +1,1619 @@
+[
+  {
+    "id": "cello-butterflow",
+    "brand": "Cello",
+    "model": "Butterflow",
+    "type": "ball",
+    "verified": false,
+    "shape": "round",
+    "lengthMm": 142,
+    "diameterMm": 9.2,
+    "massGrams": 9.5,
+    "centerOfMassOffset": -0.04,
+    "friction": 0.56,
+    "restitution": 0.1,
+    "rollDamping": 0.96,
+    "angularDamping": 2.3,
+    "profile": [
+      {
+        "name": "tip",
+        "radiusMm": 0.7,
+        "lengthMm": 7,
+        "material": "metal",
+        "color": "#e2e8f0",
+        "sides": 0
+      },
+      {
+        "name": "cone",
+        "radiusMm": 4.2,
+        "lengthMm": 16,
+        "material": "metal",
+        "color": "#e2e8f0",
+        "sides": 0
+      },
+      {
+        "name": "grip",
+        "radiusMm": 4.7,
+        "lengthMm": 28,
+        "material": "rubber",
+        "color": "#1e293b",
+        "sides": 0
+      },
+      {
+        "name": "barrel",
+        "radiusMm": 4.6,
+        "lengthMm": 73,
+        "material": "glossyPlastic",
+        "color": "#1d4ed8",
+        "sides": 0
+      },
+      {
+        "name": "cap",
+        "radiusMm": 4.4,
+        "lengthMm": 18,
+        "material": "mattePlastic",
+        "color": "#e2e8f0",
+        "sides": 0
+      }
+    ],
+    "clip": {
+      "style": "flat",
+      "material": "metal",
+      "color": "#e2e8f0"
+    },
+    "stats": {
+      "weight": 5,
+      "speed": 8,
+      "grip": 6,
+      "stability": 6
+    },
+    "priceRs": 200,
+    "priceDiamonds": 0
+  },
+  {
+    "id": "cello-gripper",
+    "brand": "Cello",
+    "model": "Gripper",
+    "type": "ball",
+    "verified": false,
+    "shape": "round",
+    "lengthMm": 141,
+    "diameterMm": 9.4,
+    "massGrams": 9.8,
+    "centerOfMassOffset": -0.03,
+    "friction": 0.6,
+    "restitution": 0.09,
+    "rollDamping": 0.95,
+    "angularDamping": 2.4,
+    "profile": [
+      {
+        "name": "tip",
+        "radiusMm": 0.7,
+        "lengthMm": 7,
+        "material": "metal",
+        "color": "#e2e8f0",
+        "sides": 0
+      },
+      {
+        "name": "cone",
+        "radiusMm": 4.3,
+        "lengthMm": 15,
+        "material": "glossyPlastic",
+        "color": "#1e3a8a",
+        "sides": 0
+      },
+      {
+        "name": "grip",
+        "radiusMm": 4.8,
+        "lengthMm": 34,
+        "material": "rubber",
+        "color": "#0f172a",
+        "sides": 0
+      },
+      {
+        "name": "barrel",
+        "radiusMm": 4.7,
+        "lengthMm": 68,
+        "material": "glossyPlastic",
+        "color": "#2563eb",
+        "sides": 0
+      },
+      {
+        "name": "cap",
+        "radiusMm": 4.5,
+        "lengthMm": 17,
+        "material": "mattePlastic",
+        "color": "#cbd5e1",
+        "sides": 0
+      }
+    ],
+    "clip": {
+      "style": "flat",
+      "material": "metal",
+      "color": "#e2e8f0"
+    },
+    "stats": {
+      "weight": 5,
+      "speed": 8,
+      "grip": 8,
+      "stability": 6
+    },
+    "priceRs": 250,
+    "priceDiamonds": 0
+  },
+  {
+    "id": "cello-pinpoint",
+    "brand": "Cello",
+    "model": "Pinpoint",
+    "type": "ball",
+    "verified": false,
+    "shape": "round",
+    "lengthMm": 144,
+    "diameterMm": 8.6,
+    "massGrams": 8.4,
+    "centerOfMassOffset": -0.04,
+    "friction": 0.55,
+    "restitution": 0.1,
+    "rollDamping": 0.96,
+    "angularDamping": 2.3,
+    "profile": [
+      {
+        "name": "tip",
+        "radiusMm": 0.6,
+        "lengthMm": 8,
+        "material": "metal",
+        "color": "#e2e8f0",
+        "sides": 0
+      },
+      {
+        "name": "cone",
+        "radiusMm": 4,
+        "lengthMm": 16,
+        "material": "metal",
+        "color": "#e2e8f0",
+        "sides": 0
+      },
+      {
+        "name": "grip",
+        "radiusMm": 4.3,
+        "lengthMm": 26,
+        "material": "rubber",
+        "color": "#1e2024",
+        "sides": 0
+      },
+      {
+        "name": "barrel",
+        "radiusMm": 4.3,
+        "lengthMm": 76,
+        "material": "glossyPlastic",
+        "color": "#0284c7",
+        "sides": 0
+      },
+      {
+        "name": "cap",
+        "radiusMm": 4.1,
+        "lengthMm": 18,
+        "material": "mattePlastic",
+        "color": "#e2e8f0",
+        "sides": 0
+      }
+    ],
+    "clip": {
+      "style": "flat",
+      "material": "metal",
+      "color": "#e2e8f0"
+    },
+    "stats": {
+      "weight": 4,
+      "speed": 9,
+      "grip": 6,
+      "stability": 6
+    },
+    "priceRs": 150,
+    "priceDiamonds": 0
+  },
+  {
+    "id": "reynolds-trimax",
+    "brand": "Reynolds",
+    "model": "Trimax",
+    "type": "roller",
+    "verified": false,
+    "shape": "round",
+    "lengthMm": 139,
+    "diameterMm": 10.6,
+    "massGrams": 13.8,
+    "centerOfMassOffset": -0.06,
+    "friction": 0.6,
+    "restitution": 0.11,
+    "rollDamping": 0.95,
+    "angularDamping": 2.6,
+    "profile": [
+      {
+        "name": "tip",
+        "radiusMm": 0.7,
+        "lengthMm": 7,
+        "material": "metal",
+        "color": "#e2e8f0",
+        "sides": 0
+      },
+      {
+        "name": "cone",
+        "radiusMm": 4.8,
+        "lengthMm": 15,
+        "material": "glossyPlastic",
+        "color": "#1e3a8a",
+        "sides": 0
+      },
+      {
+        "name": "grip",
+        "radiusMm": 5.3,
+        "lengthMm": 28,
+        "material": "rubber",
+        "color": "#1e293b",
+        "sides": 0
+      },
+      {
+        "name": "barrel",
+        "radiusMm": 5.3,
+        "lengthMm": 70,
+        "material": "glossyPlastic",
+        "color": "#1e40af",
+        "sides": 0
+      },
+      {
+        "name": "cap",
+        "radiusMm": 5.1,
+        "lengthMm": 19,
+        "material": "mattePlastic",
+        "color": "#cbd5e1",
+        "sides": 0
+      }
+    ],
+    "clip": {
+      "style": "flat",
+      "material": "metal",
+      "color": "#cbd5e1"
+    },
+    "stats": {
+      "weight": 7,
+      "speed": 7,
+      "grip": 8,
+      "stability": 7
+    },
+    "priceRs": 850,
+    "priceDiamonds": 0
+  },
+  {
+    "id": "reynolds-045-fine-carbure",
+    "brand": "Reynolds",
+    "model": "045 Fine Carbure",
+    "type": "ball",
+    "verified": false,
+    "shape": "hexagonal",
+    "lengthMm": 145,
+    "diameterMm": 8.4,
+    "massGrams": 7.8,
+    "centerOfMassOffset": -0.03,
+    "friction": 0.64,
+    "restitution": 0.08,
+    "rollDamping": 0.91,
+    "angularDamping": 3.6,
+    "profile": [
+      {
+        "name": "tip",
+        "radiusMm": 0.6,
+        "lengthMm": 7,
+        "material": "metal",
+        "color": "#1d4ed8",
+        "sides": 0
+      },
+      {
+        "name": "cone",
+        "radiusMm": 3.9,
+        "lengthMm": 16,
+        "material": "mattePlastic",
+        "color": "#1d4ed8",
+        "sides": 0
+      },
+      {
+        "name": "grip",
+        "radiusMm": 4.2,
+        "lengthMm": 25,
+        "material": "mattePlastic",
+        "color": "#e2e8f0",
+        "sides": 6
+      },
+      {
+        "name": "barrel",
+        "radiusMm": 4.2,
+        "lengthMm": 80,
+        "material": "glossyPlastic",
+        "color": "#f1f5f9",
+        "sides": 6
+      },
+      {
+        "name": "cap",
+        "radiusMm": 4.1,
+        "lengthMm": 17,
+        "material": "mattePlastic",
+        "color": "#1d4ed8",
+        "sides": 6
+      }
+    ],
+    "clip": {
+      "style": "flat",
+      "material": "mattePlastic",
+      "color": "#1d4ed8"
+    },
+    "stats": {
+      "weight": 3,
+      "speed": 9,
+      "grip": 7,
+      "stability": 8
+    },
+    "priceRs": 140,
+    "priceDiamonds": 0
+  },
+  {
+    "id": "reynolds-racer",
+    "brand": "Reynolds",
+    "model": "Racer Gel",
+    "type": "gel",
+    "verified": false,
+    "shape": "round",
+    "lengthMm": 140,
+    "diameterMm": 9.8,
+    "massGrams": 11.2,
+    "centerOfMassOffset": -0.05,
+    "friction": 0.58,
+    "restitution": 0.1,
+    "rollDamping": 0.95,
+    "angularDamping": 2.5,
+    "profile": [
+      {
+        "name": "tip",
+        "radiusMm": 0.7,
+        "lengthMm": 7,
+        "material": "metal",
+        "color": "#e2e8f0",
+        "sides": 0
+      },
+      {
+        "name": "cone",
+        "radiusMm": 4.5,
+        "lengthMm": 15,
+        "material": "glossyPlastic",
+        "color": "#dc2626",
+        "sides": 0
+      },
+      {
+        "name": "grip",
+        "radiusMm": 4.9,
+        "lengthMm": 28,
+        "material": "rubber",
+        "color": "#18181b",
+        "sides": 0
+      },
+      {
+        "name": "barrel",
+        "radiusMm": 4.9,
+        "lengthMm": 72,
+        "material": "glossyPlastic",
+        "color": "#e2e8f0",
+        "sides": 0
+      },
+      {
+        "name": "cap",
+        "radiusMm": 4.7,
+        "lengthMm": 18,
+        "material": "mattePlastic",
+        "color": "#dc2626",
+        "sides": 0
+      }
+    ],
+    "clip": {
+      "style": "flat",
+      "material": "metal",
+      "color": "#cbd5e1"
+    },
+    "stats": {
+      "weight": 6,
+      "speed": 8,
+      "grip": 7,
+      "stability": 7
+    },
+    "priceRs": 500,
+    "priceDiamonds": 0
+  },
+  {
+    "id": "flair-hauser-xo",
+    "brand": "Flair",
+    "model": "Hauser XO",
+    "type": "ball",
+    "verified": false,
+    "shape": "round",
+    "lengthMm": 141,
+    "diameterMm": 9,
+    "massGrams": 9,
+    "centerOfMassOffset": -0.02,
+    "friction": 0.54,
+    "restitution": 0.09,
+    "rollDamping": 0.96,
+    "angularDamping": 2.2,
+    "profile": [
+      {
+        "name": "tip",
+        "radiusMm": 0.6,
+        "lengthMm": 7,
+        "material": "metal",
+        "color": "#e2e8f0",
+        "sides": 0
+      },
+      {
+        "name": "cone",
+        "radiusMm": 4.2,
+        "lengthMm": 15,
+        "material": "mattePlastic",
+        "color": "#18181b",
+        "sides": 0
+      },
+      {
+        "name": "grip",
+        "radiusMm": 4.5,
+        "lengthMm": 26,
+        "material": "mattePlastic",
+        "color": "#27272a",
+        "sides": 0
+      },
+      {
+        "name": "barrel",
+        "radiusMm": 4.5,
+        "lengthMm": 75,
+        "material": "mattePlastic",
+        "color": "#18181b",
+        "sides": 0
+      },
+      {
+        "name": "cap",
+        "radiusMm": 4.4,
+        "lengthMm": 18,
+        "material": "glossyPlastic",
+        "color": "#3b82f6",
+        "sides": 0
+      }
+    ],
+    "clip": {
+      "style": "flat",
+      "material": "mattePlastic",
+      "color": "#3b82f6"
+    },
+    "stats": {
+      "weight": 4,
+      "speed": 9,
+      "grip": 7,
+      "stability": 6
+    },
+    "priceRs": 0,
+    "priceDiamonds": 0
+  },
+  {
+    "id": "flair-writo-meter",
+    "brand": "Flair",
+    "model": "Writo-Meter",
+    "type": "ball",
+    "verified": false,
+    "shape": "round",
+    "lengthMm": 146,
+    "diameterMm": 10.2,
+    "massGrams": 12.6,
+    "centerOfMassOffset": -0.04,
+    "friction": 0.57,
+    "restitution": 0.1,
+    "rollDamping": 0.95,
+    "angularDamping": 2.5,
+    "profile": [
+      {
+        "name": "tip",
+        "radiusMm": 0.7,
+        "lengthMm": 7,
+        "material": "metal",
+        "color": "#e2e8f0",
+        "sides": 0
+      },
+      {
+        "name": "cone",
+        "radiusMm": 4.6,
+        "lengthMm": 15,
+        "material": "metal",
+        "color": "#e2e8f0",
+        "sides": 0
+      },
+      {
+        "name": "grip",
+        "radiusMm": 5.1,
+        "lengthMm": 28,
+        "material": "rubber",
+        "color": "#1e2024",
+        "sides": 0
+      },
+      {
+        "name": "barrel",
+        "radiusMm": 5.1,
+        "lengthMm": 78,
+        "material": "glossyPlastic",
+        "color": "#b91c1c",
+        "sides": 0
+      },
+      {
+        "name": "cap",
+        "radiusMm": 4.9,
+        "lengthMm": 18,
+        "material": "mattePlastic",
+        "color": "#e2e8f0",
+        "sides": 0
+      }
+    ],
+    "clip": {
+      "style": "flat",
+      "material": "metal",
+      "color": "#e2e8f0"
+    },
+    "stats": {
+      "weight": 6,
+      "speed": 7,
+      "grip": 7,
+      "stability": 7
+    },
+    "priceRs": 600,
+    "priceDiamonds": 0
+  },
+  {
+    "id": "linc-pentonic",
+    "brand": "Linc",
+    "model": "Pentonic",
+    "type": "ball",
+    "verified": false,
+    "shape": "round",
+    "lengthMm": 142,
+    "diameterMm": 8.8,
+    "massGrams": 8.6,
+    "centerOfMassOffset": -0.03,
+    "friction": 0.58,
+    "restitution": 0.09,
+    "rollDamping": 0.95,
+    "angularDamping": 2.4,
+    "profile": [
+      {
+        "name": "tip",
+        "radiusMm": 0.6,
+        "lengthMm": 7,
+        "material": "metal",
+        "color": "#e2e8f0",
+        "sides": 0
+      },
+      {
+        "name": "cone",
+        "radiusMm": 4,
+        "lengthMm": 15,
+        "material": "mattePlastic",
+        "color": "#27272a",
+        "sides": 0
+      },
+      {
+        "name": "grip",
+        "radiusMm": 4.4,
+        "lengthMm": 26,
+        "material": "mattePlastic",
+        "color": "#18181b",
+        "sides": 0
+      },
+      {
+        "name": "barrel",
+        "radiusMm": 4.4,
+        "lengthMm": 76,
+        "material": "mattePlastic",
+        "color": "#27272a",
+        "sides": 0
+      },
+      {
+        "name": "cap",
+        "radiusMm": 4.3,
+        "lengthMm": 18,
+        "material": "glossyPlastic",
+        "color": "#60a5fa",
+        "sides": 0
+      }
+    ],
+    "clip": {
+      "style": "flat",
+      "material": "mattePlastic",
+      "color": "#60a5fa"
+    },
+    "stats": {
+      "weight": 4,
+      "speed": 8,
+      "grip": 7,
+      "stability": 7
+    },
+    "priceRs": 180,
+    "priceDiamonds": 0
+  },
+  {
+    "id": "linc-ocean-gel",
+    "brand": "Linc",
+    "model": "Ocean Gel",
+    "type": "gel",
+    "verified": false,
+    "shape": "round",
+    "lengthMm": 140,
+    "diameterMm": 9.8,
+    "massGrams": 11.4,
+    "centerOfMassOffset": -0.04,
+    "friction": 0.56,
+    "restitution": 0.11,
+    "rollDamping": 0.95,
+    "angularDamping": 2.5,
+    "profile": [
+      {
+        "name": "tip",
+        "radiusMm": 0.7,
+        "lengthMm": 7,
+        "material": "metal",
+        "color": "#e2e8f0",
+        "sides": 0
+      },
+      {
+        "name": "cone",
+        "radiusMm": 4.5,
+        "lengthMm": 15,
+        "material": "glossyPlastic",
+        "color": "#0284c7",
+        "sides": 0
+      },
+      {
+        "name": "grip",
+        "radiusMm": 4.9,
+        "lengthMm": 28,
+        "material": "rubber",
+        "color": "#0c4a6e",
+        "sides": 0
+      },
+      {
+        "name": "barrel",
+        "radiusMm": 4.9,
+        "lengthMm": 72,
+        "material": "glossyPlastic",
+        "color": "#38bdf8",
+        "sides": 0
+      },
+      {
+        "name": "cap",
+        "radiusMm": 4.7,
+        "lengthMm": 18,
+        "material": "mattePlastic",
+        "color": "#0284c7",
+        "sides": 0
+      }
+    ],
+    "clip": {
+      "style": "flat",
+      "material": "metal",
+      "color": "#e2e8f0"
+    },
+    "stats": {
+      "weight": 6,
+      "speed": 8,
+      "grip": 7,
+      "stability": 7
+    },
+    "priceRs": 650,
+    "priceDiamonds": 0
+  },
+  {
+    "id": "montex-hy-speed",
+    "brand": "Montex",
+    "model": "Hy-Speed",
+    "type": "ball",
+    "verified": false,
+    "shape": "round",
+    "lengthMm": 143,
+    "diameterMm": 9.5,
+    "massGrams": 10.2,
+    "centerOfMassOffset": -0.05,
+    "friction": 0.55,
+    "restitution": 0.1,
+    "rollDamping": 0.96,
+    "angularDamping": 2.3,
+    "profile": [
+      {
+        "name": "tip",
+        "radiusMm": 0.7,
+        "lengthMm": 7,
+        "material": "metal",
+        "color": "#e2e8f0",
+        "sides": 0
+      },
+      {
+        "name": "cone",
+        "radiusMm": 4.3,
+        "lengthMm": 16,
+        "material": "metal",
+        "color": "#cbd5e1",
+        "sides": 0
+      },
+      {
+        "name": "grip",
+        "radiusMm": 4.8,
+        "lengthMm": 28,
+        "material": "rubber",
+        "color": "#1e2024",
+        "sides": 0
+      },
+      {
+        "name": "barrel",
+        "radiusMm": 4.75,
+        "lengthMm": 74,
+        "material": "glossyPlastic",
+        "color": "#0f766e",
+        "sides": 0
+      },
+      {
+        "name": "cap",
+        "radiusMm": 4.5,
+        "lengthMm": 18,
+        "material": "mattePlastic",
+        "color": "#cbd5e1",
+        "sides": 0
+      }
+    ],
+    "clip": {
+      "style": "flat",
+      "material": "metal",
+      "color": "#cbd5e1"
+    },
+    "stats": {
+      "weight": 5,
+      "speed": 8,
+      "grip": 6,
+      "stability": 6
+    },
+    "priceRs": 260,
+    "priceDiamonds": 0
+  },
+  {
+    "id": "camlin-hybrid",
+    "brand": "Camlin",
+    "model": "Hybrid",
+    "type": "roller",
+    "verified": false,
+    "shape": "round",
+    "lengthMm": 141,
+    "diameterMm": 10.4,
+    "massGrams": 12.8,
+    "centerOfMassOffset": -0.05,
+    "friction": 0.59,
+    "restitution": 0.1,
+    "rollDamping": 0.95,
+    "angularDamping": 2.6,
+    "profile": [
+      {
+        "name": "tip",
+        "radiusMm": 0.7,
+        "lengthMm": 7,
+        "material": "metal",
+        "color": "#e2e8f0",
+        "sides": 0
+      },
+      {
+        "name": "cone",
+        "radiusMm": 4.7,
+        "lengthMm": 15,
+        "material": "mattePlastic",
+        "color": "#1e293b",
+        "sides": 0
+      },
+      {
+        "name": "grip",
+        "radiusMm": 5.2,
+        "lengthMm": 28,
+        "material": "rubber",
+        "color": "#0f172a",
+        "sides": 0
+      },
+      {
+        "name": "barrel",
+        "radiusMm": 5.2,
+        "lengthMm": 73,
+        "material": "glossyPlastic",
+        "color": "#334155",
+        "sides": 0
+      },
+      {
+        "name": "cap",
+        "radiusMm": 5,
+        "lengthMm": 18,
+        "material": "mattePlastic",
+        "color": "#e2e8f0",
+        "sides": 0
+      }
+    ],
+    "clip": {
+      "style": "flat",
+      "material": "metal",
+      "color": "#e2e8f0"
+    },
+    "stats": {
+      "weight": 7,
+      "speed": 7,
+      "grip": 7,
+      "stability": 7
+    },
+    "priceRs": 750,
+    "priceDiamonds": 0
+  },
+  {
+    "id": "doms-zoom",
+    "brand": "Doms",
+    "model": "Zoom",
+    "type": "ball",
+    "verified": false,
+    "shape": "round",
+    "lengthMm": 142,
+    "diameterMm": 9.2,
+    "massGrams": 9.2,
+    "centerOfMassOffset": -0.04,
+    "friction": 0.57,
+    "restitution": 0.09,
+    "rollDamping": 0.95,
+    "angularDamping": 2.4,
+    "profile": [
+      {
+        "name": "tip",
+        "radiusMm": 0.6,
+        "lengthMm": 7,
+        "material": "metal",
+        "color": "#e2e8f0",
+        "sides": 0
+      },
+      {
+        "name": "cone",
+        "radiusMm": 4.2,
+        "lengthMm": 15,
+        "material": "glossyPlastic",
+        "color": "#f97316",
+        "sides": 0
+      },
+      {
+        "name": "grip",
+        "radiusMm": 4.6,
+        "lengthMm": 27,
+        "material": "rubber",
+        "color": "#18181b",
+        "sides": 0
+      },
+      {
+        "name": "barrel",
+        "radiusMm": 4.6,
+        "lengthMm": 75,
+        "material": "glossyPlastic",
+        "color": "#ea580c",
+        "sides": 0
+      },
+      {
+        "name": "cap",
+        "radiusMm": 4.4,
+        "lengthMm": 18,
+        "material": "mattePlastic",
+        "color": "#18181b",
+        "sides": 0
+      }
+    ],
+    "clip": {
+      "style": "flat",
+      "material": "metal",
+      "color": "#e2e8f0"
+    },
+    "stats": {
+      "weight": 4,
+      "speed": 8,
+      "grip": 7,
+      "stability": 6
+    },
+    "priceRs": 220,
+    "priceDiamonds": 0
+  },
+  {
+    "id": "natraj-pencil",
+    "brand": "Natraj",
+    "model": "621 HB Pencil",
+    "type": "pencil",
+    "verified": false,
+    "shape": "hexagonal",
+    "lengthMm": 172,
+    "diameterMm": 7.2,
+    "massGrams": 5.4,
+    "centerOfMassOffset": 0.02,
+    "friction": 0.76,
+    "restitution": 0.06,
+    "rollDamping": 0.9,
+    "angularDamping": 3.9,
+    "profile": [
+      {
+        "name": "tip",
+        "radiusMm": 1,
+        "lengthMm": 7,
+        "material": "graphite",
+        "color": "#27272a",
+        "sides": 0
+      },
+      {
+        "name": "cone",
+        "radiusMm": 3.6,
+        "lengthMm": 19,
+        "material": "wood",
+        "color": "#d8b084",
+        "sides": 0
+      },
+      {
+        "name": "barrel",
+        "radiusMm": 3.6,
+        "lengthMm": 137,
+        "material": "mattePlastic",
+        "color": "#dc2626",
+        "sides": 6
+      },
+      {
+        "name": "cap",
+        "radiusMm": 3.7,
+        "lengthMm": 9,
+        "material": "metal",
+        "color": "#c4a45a",
+        "sides": 0
+      }
+    ],
+    "clip": {
+      "style": "none",
+      "material": "metal"
+    },
+    "stats": {
+      "weight": 2,
+      "speed": 10,
+      "grip": 8,
+      "stability": 9
+    },
+    "priceRs": 100,
+    "priceDiamonds": 0
+  },
+  {
+    "id": "apsara-pencil",
+    "brand": "Apsara",
+    "model": "Platinum Extra Dark",
+    "type": "pencil",
+    "verified": false,
+    "shape": "hexagonal",
+    "lengthMm": 174,
+    "diameterMm": 7.4,
+    "massGrams": 5.8,
+    "centerOfMassOffset": 0.02,
+    "friction": 0.74,
+    "restitution": 0.06,
+    "rollDamping": 0.9,
+    "angularDamping": 3.9,
+    "profile": [
+      {
+        "name": "tip",
+        "radiusMm": 1,
+        "lengthMm": 7,
+        "material": "graphite",
+        "color": "#18181b",
+        "sides": 0
+      },
+      {
+        "name": "cone",
+        "radiusMm": 3.7,
+        "lengthMm": 19,
+        "material": "wood",
+        "color": "#d8b084",
+        "sides": 0
+      },
+      {
+        "name": "barrel",
+        "radiusMm": 3.7,
+        "lengthMm": 139,
+        "material": "mattePlastic",
+        "color": "#52525b",
+        "sides": 6
+      },
+      {
+        "name": "cap",
+        "radiusMm": 3.8,
+        "lengthMm": 9,
+        "material": "metal",
+        "color": "#e4e4e7",
+        "sides": 0
+      }
+    ],
+    "clip": {
+      "style": "none",
+      "material": "metal"
+    },
+    "stats": {
+      "weight": 2,
+      "speed": 10,
+      "grip": 8,
+      "stability": 9
+    },
+    "priceRs": 120,
+    "priceDiamonds": 0
+  },
+  {
+    "id": "pilot-v5",
+    "brand": "Pilot",
+    "model": "Hi-Tecpoint V5",
+    "type": "roller",
+    "verified": false,
+    "shape": "round",
+    "lengthMm": 136,
+    "diameterMm": 10.4,
+    "massGrams": 12.2,
+    "centerOfMassOffset": -0.05,
+    "friction": 0.56,
+    "restitution": 0.12,
+    "rollDamping": 0.95,
+    "angularDamping": 2.5,
+    "profile": [
+      {
+        "name": "tip",
+        "radiusMm": 0.6,
+        "lengthMm": 8,
+        "material": "metal",
+        "color": "#e2e8f0",
+        "sides": 0
+      },
+      {
+        "name": "cone",
+        "radiusMm": 4.6,
+        "lengthMm": 14,
+        "material": "glossyPlastic",
+        "color": "#1e293b",
+        "sides": 0
+      },
+      {
+        "name": "grip",
+        "radiusMm": 5.2,
+        "lengthMm": 24,
+        "material": "mattePlastic",
+        "color": "#0f172a",
+        "sides": 0
+      },
+      {
+        "name": "barrel",
+        "radiusMm": 5.2,
+        "lengthMm": 72,
+        "material": "glossyPlastic",
+        "color": "#334155",
+        "sides": 0
+      },
+      {
+        "name": "cap",
+        "radiusMm": 5,
+        "lengthMm": 18,
+        "material": "metal",
+        "color": "#94a3b8",
+        "sides": 0
+      }
+    ],
+    "clip": {
+      "style": "flat",
+      "material": "metal",
+      "color": "#cbd5e1"
+    },
+    "stats": {
+      "weight": 6,
+      "speed": 7,
+      "grip": 6,
+      "stability": 7
+    },
+    "priceRs": 950,
+    "priceDiamonds": 0
+  },
+  {
+    "id": "pilot-frixion",
+    "brand": "Pilot",
+    "model": "FriXion Ball",
+    "type": "gel",
+    "verified": false,
+    "shape": "round",
+    "lengthMm": 145,
+    "diameterMm": 10.6,
+    "massGrams": 13,
+    "centerOfMassOffset": -0.04,
+    "friction": 0.59,
+    "restitution": 0.1,
+    "rollDamping": 0.95,
+    "angularDamping": 2.6,
+    "profile": [
+      {
+        "name": "tip",
+        "radiusMm": 0.7,
+        "lengthMm": 7,
+        "material": "metal",
+        "color": "#e2e8f0",
+        "sides": 0
+      },
+      {
+        "name": "cone",
+        "radiusMm": 4.8,
+        "lengthMm": 15,
+        "material": "glossyPlastic",
+        "color": "#1d4ed8",
+        "sides": 0
+      },
+      {
+        "name": "grip",
+        "radiusMm": 5.3,
+        "lengthMm": 30,
+        "material": "rubber",
+        "color": "#1e3a8a",
+        "sides": 0
+      },
+      {
+        "name": "barrel",
+        "radiusMm": 5.3,
+        "lengthMm": 74,
+        "material": "glossyPlastic",
+        "color": "#2563eb",
+        "sides": 0
+      },
+      {
+        "name": "cap",
+        "radiusMm": 5,
+        "lengthMm": 19,
+        "material": "rubber",
+        "color": "#cbd5e1",
+        "sides": 0
+      }
+    ],
+    "clip": {
+      "style": "flat",
+      "material": "glossyPlastic",
+      "color": "#1d4ed8"
+    },
+    "stats": {
+      "weight": 7,
+      "speed": 7,
+      "grip": 8,
+      "stability": 7
+    },
+    "priceRs": 0,
+    "priceDiamonds": 20
+  },
+  {
+    "id": "uniball-signo",
+    "brand": "Uniball",
+    "model": "Signo 207",
+    "type": "gel",
+    "verified": false,
+    "shape": "round",
+    "lengthMm": 142,
+    "diameterMm": 11,
+    "massGrams": 13.6,
+    "centerOfMassOffset": -0.05,
+    "friction": 0.57,
+    "restitution": 0.11,
+    "rollDamping": 0.94,
+    "angularDamping": 2.6,
+    "profile": [
+      {
+        "name": "tip",
+        "radiusMm": 0.7,
+        "lengthMm": 7,
+        "material": "metal",
+        "color": "#e2e8f0",
+        "sides": 0
+      },
+      {
+        "name": "cone",
+        "radiusMm": 5,
+        "lengthMm": 15,
+        "material": "metal",
+        "color": "#cbd5e1",
+        "sides": 0
+      },
+      {
+        "name": "grip",
+        "radiusMm": 5.5,
+        "lengthMm": 30,
+        "material": "rubber",
+        "color": "#18181b",
+        "sides": 0
+      },
+      {
+        "name": "barrel",
+        "radiusMm": 5.5,
+        "lengthMm": 72,
+        "material": "glossyPlastic",
+        "color": "#3f3f46",
+        "sides": 0
+      },
+      {
+        "name": "cap",
+        "radiusMm": 5.2,
+        "lengthMm": 18,
+        "material": "metal",
+        "color": "#e2e8f0",
+        "sides": 0
+      }
+    ],
+    "clip": {
+      "style": "flat",
+      "material": "metal",
+      "color": "#e2e8f0"
+    },
+    "stats": {
+      "weight": 7,
+      "speed": 7,
+      "grip": 8,
+      "stability": 7
+    },
+    "priceRs": 0,
+    "priceDiamonds": 30
+  },
+  {
+    "id": "uniball-eye",
+    "brand": "Uniball",
+    "model": "Eye Fine",
+    "type": "roller",
+    "verified": false,
+    "shape": "round",
+    "lengthMm": 138,
+    "diameterMm": 10.8,
+    "massGrams": 12.8,
+    "centerOfMassOffset": -0.05,
+    "friction": 0.54,
+    "restitution": 0.11,
+    "rollDamping": 0.95,
+    "angularDamping": 2.5,
+    "profile": [
+      {
+        "name": "tip",
+        "radiusMm": 0.7,
+        "lengthMm": 7,
+        "material": "metal",
+        "color": "#e2e8f0",
+        "sides": 0
+      },
+      {
+        "name": "cone",
+        "radiusMm": 4.9,
+        "lengthMm": 15,
+        "material": "glossyPlastic",
+        "color": "#1d4ed8",
+        "sides": 0
+      },
+      {
+        "name": "grip",
+        "radiusMm": 5.4,
+        "lengthMm": 24,
+        "material": "mattePlastic",
+        "color": "#64748b",
+        "sides": 0
+      },
+      {
+        "name": "barrel",
+        "radiusMm": 5.4,
+        "lengthMm": 74,
+        "material": "glossyPlastic",
+        "color": "#94a3b8",
+        "sides": 0
+      },
+      {
+        "name": "cap",
+        "radiusMm": 5.1,
+        "lengthMm": 18,
+        "material": "metal",
+        "color": "#1d4ed8",
+        "sides": 0
+      }
+    ],
+    "clip": {
+      "style": "flat",
+      "material": "metal",
+      "color": "#e2e8f0"
+    },
+    "stats": {
+      "weight": 7,
+      "speed": 7,
+      "grip": 6,
+      "stability": 7
+    },
+    "priceRs": 0,
+    "priceDiamonds": 25
+  },
+  {
+    "id": "parker-vector-india",
+    "brand": "Parker",
+    "model": "Vector (India)",
+    "type": "fountain",
+    "verified": false,
+    "shape": "round",
+    "lengthMm": 135,
+    "diameterMm": 10.2,
+    "massGrams": 16.8,
+    "centerOfMassOffset": -0.09,
+    "friction": 0.5,
+    "restitution": 0.14,
+    "rollDamping": 0.92,
+    "angularDamping": 3.1,
+    "isMetal": true,
+    "profile": [
+      {
+        "name": "tip",
+        "radiusMm": 0.8,
+        "lengthMm": 8,
+        "material": "metal",
+        "color": "#f8fafc",
+        "sides": 0
+      },
+      {
+        "name": "cone",
+        "radiusMm": 4.6,
+        "lengthMm": 16,
+        "material": "metal",
+        "color": "#e2e8f0",
+        "sides": 0
+      },
+      {
+        "name": "grip",
+        "radiusMm": 4.9,
+        "lengthMm": 24,
+        "material": "glossyPlastic",
+        "color": "#1e293b",
+        "sides": 0
+      },
+      {
+        "name": "barrel",
+        "radiusMm": 5.1,
+        "lengthMm": 69,
+        "material": "metal",
+        "color": "#cbd5e1",
+        "sides": 0
+      },
+      {
+        "name": "cap",
+        "radiusMm": 5.1,
+        "lengthMm": 18,
+        "material": "metal",
+        "color": "#f8fafc",
+        "sides": 0
+      }
+    ],
+    "clip": {
+      "style": "flat",
+      "material": "metal",
+      "color": "#f8fafc"
+    },
+    "stats": {
+      "weight": 8,
+      "speed": 7,
+      "grip": 5,
+      "stability": 7
+    },
+    "priceRs": 0,
+    "priceDiamonds": 50
+  },
+  {
+    "id": "hero-fountain-pen",
+    "brand": "Hero",
+    "model": "329 Fountain Pen",
+    "type": "fountain",
+    "verified": false,
+    "shape": "round",
+    "lengthMm": 138,
+    "diameterMm": 10.5,
+    "massGrams": 15.6,
+    "centerOfMassOffset": -0.1,
+    "friction": 0.52,
+    "restitution": 0.13,
+    "rollDamping": 0.93,
+    "angularDamping": 3,
+    "isMetal": true,
+    "profile": [
+      {
+        "name": "tip",
+        "radiusMm": 0.8,
+        "lengthMm": 8,
+        "material": "metal",
+        "color": "#eab308",
+        "sides": 0
+      },
+      {
+        "name": "cone",
+        "radiusMm": 4.7,
+        "lengthMm": 16,
+        "material": "glossyPlastic",
+        "color": "#7f1d1d",
+        "sides": 0
+      },
+      {
+        "name": "grip",
+        "radiusMm": 5,
+        "lengthMm": 24,
+        "material": "glossyPlastic",
+        "color": "#7f1d1d",
+        "sides": 0
+      },
+      {
+        "name": "barrel",
+        "radiusMm": 5.25,
+        "lengthMm": 72,
+        "material": "glossyPlastic",
+        "color": "#7f1d1d",
+        "sides": 0
+      },
+      {
+        "name": "cap",
+        "radiusMm": 5.3,
+        "lengthMm": 18,
+        "material": "metal",
+        "color": "#eab308",
+        "sides": 0
+      }
+    ],
+    "clip": {
+      "style": "flat",
+      "material": "metal",
+      "color": "#eab308"
+    },
+    "stats": {
+      "weight": 8,
+      "speed": 6,
+      "grip": 5,
+      "stability": 7
+    },
+    "priceRs": 0,
+    "priceDiamonds": 40
+  },
+  {
+    "id": "luxor-fineliner",
+    "brand": "Luxor",
+    "model": "Fine Writer",
+    "type": "marker",
+    "verified": false,
+    "shape": "round",
+    "lengthMm": 139,
+    "diameterMm": 11.4,
+    "massGrams": 14,
+    "centerOfMassOffset": -0.05,
+    "friction": 0.62,
+    "restitution": 0.09,
+    "rollDamping": 0.94,
+    "angularDamping": 2.7,
+    "profile": [
+      {
+        "name": "tip",
+        "radiusMm": 1.1,
+        "lengthMm": 7,
+        "material": "metal",
+        "color": "#e2e8f0",
+        "sides": 0
+      },
+      {
+        "name": "cone",
+        "radiusMm": 5,
+        "lengthMm": 14,
+        "material": "mattePlastic",
+        "color": "#1e293b",
+        "sides": 0
+      },
+      {
+        "name": "grip",
+        "radiusMm": 5.7,
+        "lengthMm": 24,
+        "material": "mattePlastic",
+        "color": "#1e40af",
+        "sides": 0
+      },
+      {
+        "name": "barrel",
+        "radiusMm": 5.7,
+        "lengthMm": 76,
+        "material": "glossyPlastic",
+        "color": "#f8fafc",
+        "sides": 0
+      },
+      {
+        "name": "cap",
+        "radiusMm": 5.5,
+        "lengthMm": 18,
+        "material": "mattePlastic",
+        "color": "#1e40af",
+        "sides": 0
+      }
+    ],
+    "clip": {
+      "style": "flat",
+      "material": "metal",
+      "color": "#e2e8f0"
+    },
+    "stats": {
+      "weight": 7,
+      "speed": 6,
+      "grip": 7,
+      "stability": 8
+    },
+    "priceRs": 1000,
+    "priceDiamonds": 0
+  },
+  {
+    "id": "rotomac-fighter",
+    "brand": "Rotomac",
+    "model": "Fighter Ball",
+    "type": "ball",
+    "verified": false,
+    "shape": "hexagonal",
+    "lengthMm": 144,
+    "diameterMm": 8.9,
+    "massGrams": 8.8,
+    "centerOfMassOffset": -0.04,
+    "friction": 0.62,
+    "restitution": 0.08,
+    "rollDamping": 0.91,
+    "angularDamping": 3.5,
+    "profile": [
+      {
+        "name": "tip",
+        "radiusMm": 0.6,
+        "lengthMm": 7,
+        "material": "metal",
+        "color": "#e2e8f0",
+        "sides": 0
+      },
+      {
+        "name": "cone",
+        "radiusMm": 4.1,
+        "lengthMm": 16,
+        "material": "glossyPlastic",
+        "color": "#2563eb",
+        "sides": 0
+      },
+      {
+        "name": "grip",
+        "radiusMm": 4.45,
+        "lengthMm": 25,
+        "material": "rubber",
+        "color": "#1e293b",
+        "sides": 6
+      },
+      {
+        "name": "barrel",
+        "radiusMm": 4.45,
+        "lengthMm": 78,
+        "material": "glossyPlastic",
+        "color": "#2563eb",
+        "sides": 6
+      },
+      {
+        "name": "cap",
+        "radiusMm": 4.3,
+        "lengthMm": 18,
+        "material": "mattePlastic",
+        "color": "#facc15",
+        "sides": 6
+      }
+    ],
+    "clip": {
+      "style": "flat",
+      "material": "mattePlastic",
+      "color": "#facc15"
+    },
+    "stats": {
+      "weight": 4,
+      "speed": 8,
+      "grip": 7,
+      "stability": 8
+    },
+    "priceRs": 300,
+    "priceDiamonds": 0
+  }
+]
