@@ -81,6 +81,33 @@ export async function createServerApp(dbPath?: string, port = Number(process.env
     res.json({ ok: true });
   });
 
+  // Proxy GitHub Release graphics packs to avoid browser CORS on github.com 302 redirects
+  const GFX_RELEASE_BASE = (
+    process.env.GFX_RELEASE_BASE ||
+    'https://github.com/Imagine-Cloud-Service/desk.pen.fight.graphics/releases/download/v1.0.0'
+  ).replace(/\/$/, '');
+
+  app.get('/api/gfx/:tier', async (req, res) => {
+    const tier = String(req.params.tier || '').toLowerCase();
+    if (!['medium', 'high', 'ultra'].includes(tier)) {
+      return res.status(400).json({ error: 'Invalid graphics tier' });
+    }
+    const targetUrl = `${GFX_RELEASE_BASE}/penfight-gfx-${tier}.json`;
+    try {
+      const upstream = await fetch(targetUrl, { redirect: 'follow' });
+      if (!upstream.ok) {
+        return res.status(upstream.status).json({ error: `Upstream HTTP ${upstream.status}` });
+      }
+      const body = await upstream.text();
+      res.setHeader('Content-Type', 'application/json');
+      res.setHeader('Content-Length', Buffer.byteLength(body, 'utf8'));
+      res.setHeader('Cache-Control', 'public, max-age=86400');
+      res.send(body);
+    } catch (err) {
+      res.status(502).json({ error: (err as Error).message });
+    }
+  });
+
   app.post('/api/auth/guest', (req, res) => {
     try {
       const existingToken = String(req.body?.token || '');
